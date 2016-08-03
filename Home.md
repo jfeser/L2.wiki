@@ -3,7 +3,7 @@
 
 # Building and Running λ²
 
-Install OCaml Package Manger (OPAM) by following instructions [here](http://opam.ocaml.org/doc/Install.html).
+Install OPAM by following instructions [here](http://opam.ocaml.org/doc/Install.html).
 
 Install dependencies:
 ```
